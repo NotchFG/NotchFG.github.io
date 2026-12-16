@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NOTCH - Freelancer en desarrollo web. Creo experiencias web claras, funcionales y con personalidad.">
+  <title>NOTCH | Freelancer en Desarrollo Web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio">
+        <span class="brand-mark">N</span>
+        <span class="brand-text">NOTCH</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú">
+        <span></span><span></span>
+      </button>
+      <div class="nav-menu" id="nav-menu">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#contacto" class="nav-cta">Contacto</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">Freelancer en Desarrollo Web</p>
+        <h1>Construyo webs que se ven bien y <span class="accent">funcionan mejor</span>.</h1>
+        <p class="hero-lead">Soy <strong>NOTCH</strong>, desarrollador web freelance. Me enfoco en crear productos digitales claros, útiles y con una identidad visual que destaque. Desde landing pages hasta aplicaciones web, convierto ideas en experiencias reales.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
+          <a class="btn btn-ghost" href="#contacto">Hablemos</a>
+        </div>
+        <div class="hero-meta">
+          <div class="meta-item">
+            <span class="meta-value" id="repo-count">—</span>
+            <span class="meta-label">Repos públicos</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-value">5+</span>
+            <span class="meta-label">Proyectos destacados</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-value">Web</span>
+            <span class="meta-label">Enfoque principal</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card">
+          <div class="hero-card-top">
+            <div class="dots"><span></span><span></span><span></span></div>
+            <span class="mono">notch.dev</span>
+          </div>
+          <div class="hero-card-body">
+            <p class="code-line"><span class="c-muted">const</span> <span class="c-accent">developer</span> = {</p>
+            <p class="code-line indent">name: <span class="c-string">"NOTCH"</span>,</p>
+            <p class="code-line indent">role: <span class="c-string">"Freelancer Web"</span>,</p>
+            <p class="code-line indent">focus: <span class="c-string">"Build. Improve. Ship."</span>,</p>
+            <p class="code-line indent">available: <span class="c-accent">true</span></p>
+            <p class="code-line">};</p>
+            <div class="hero-card-status">
+              <span class="status-dot"></span> Disponible para proyectos
+            </div>
+          </div>
+        </div>
+        <div class="glow glow-a"></div>
+        <div class="glow glow-b"></div>
+      </div>
+    </section>
+
+    <section class="section container" id="proyectos">
+      <div class="section-head">
+        <p class="eyebrow">Portafolio</p>
+        <h2>Proyectos destacados</h2>
+        <p class="section-lead">Una selección de proyectos que reflejan mi forma de trabajar: soluciones prácticas, diseño cuidado y enfoque en lo que el usuario necesita.</p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card featured">
+          <div class="project-image">
+            <div class="project-browser">
+              <div class="browser-bar"><span></span><span></span><span></span><div class="browser-url">domotek-web.vercel.app</div></div>
+              <div class="browser-body project-shot">
+                <img src="assets/img/domotek-web.png" alt="Captura de Domotek Web" loading="lazy">
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-top">
+              <p class="project-type">Web App / Catálogo</p>
+              <div class="project-links">
+                <a href="https://github.com/NotchFG/domotek-web" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="Ver repositorio de Domotek Web">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.604-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3>Domotek Web</h3>
+            <p>Catálogo web conectado al inventario real del negocio. Permite explorar productos, ver ofertas vigentes, consultar detalles y contactar por WhatsApp con contexto del producto. Diseñada para convertir visitas en conversaciones.</p>
+            <ul class="tag-list">
+              <li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind</li><li>Supabase</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-image">
+            <div class="project-browser">
+              <div class="browser-bar"><span></span><span></span><span></span><div class="browser-url">inventario-multi-tienda</div></div>
+              <div class="browser-body project-shot shot-pair">
+                <figure class="shot">
+                  <img src="assets/img/inventario-login.png" alt="Login de Inventario Multi-Tienda" loading="lazy">
+                  <figcaption>Login</figcaption>
+                </figure>
+                <figure class="shot">
+                  <img src="assets/img/inventario-dashboard.png" alt="Dashboard de Inventario Multi-Tienda" loading="lazy">
+                  <figcaption>Dashboard</figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-top">
+              <p class="project-type">Sistema Web / Dashboard</p>
+              <div class="project-links">
+                <a href="https://github.com/NotchFG/inventario-multi-tienda" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="Ver repositorio de Inventario Multi-Tienda">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.604-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3>Inventario Multi-Tienda</h3>
+            <p>Sistema web para gestionar inventario en múltiples sucursales. Incluye control de productos, roles, movimientos de stock y lógica de negocio respaldada por base de datos.</p>
+            <ul class="tag-list">
+              <li>React</li><li>TypeScript</li><li>Vite</li><li>Tailwind</li><li>Supabase</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-image">
+            <div class="project-browser">
+              <div class="browser-bar"><span></span><span></span><span></span><div class="browser-url">nexo-sistemico</div></div>
+              <div class="browser-body project-shot">
+                <img src="assets/img/nexo-sistemico.png" alt="Captura de Nexo Sistémico" loading="lazy">
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-top">
+              <p class="project-type">Portal Web / Admin</p>
+            </div>
+            <h3>Nexo Sistémico</h3>
+            <p>Portal informativo con panel administrativo para publicación de contenido. Construido con enfoque en claridad, gestión editorial y acceso público a información organizada.</p>
+            <ul class="tag-list">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Supabase</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-image">
+            <div class="project-browser">
+              <div class="browser-bar"><span></span><span></span><span></span><div class="browser-url">ferulas-3d</div></div>
+              <div class="browser-body project-shot shot-pair">
+                <figure class="shot">
+                  <img src="assets/img/ferulas-login.png" alt="Login de Férulas 3D" loading="lazy">
+                  <figcaption>Login</figcaption>
+                </figure>
+                <figure class="shot">
+                  <img src="assets/img/ferulas-editor.png" alt="Editor de Férulas 3D" loading="lazy">
+                  <figcaption>Editor</figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-top">
+              <p class="project-type">Aplicación 3D / Web</p>
+              <div class="project-links">
+                <a href="https://github.com/NotchFG/Ferulas3D" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="Ver repositorio de Férulas 3D">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.604-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3>Férulas 3D</h3>
+            <p>Proyecto orientado a la visualización y gestión de férulas 3D. Combina interfaz web moderna con procesamiento y manejo de modelos, buscando una experiencia técnica pero accesible.</p>
+            <ul class="tag-list">
+              <li>Angular</li><li>TypeScript</li><li>Django</li><li>Three.js</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-image">
+            <div class="project-browser mobile-mock-wrap">
+              <div class="mobile-mock">
+                <div class="mobile-notch"></div>
+                <img src="assets/img/nplayer-2.png" alt="Captura de N-Player mostrando el reproductor" class="mobile-screen" loading="lazy">
+              </div>
+              <div class="mobile-mock secondary">
+                <div class="mobile-notch"></div>
+                <img src="assets/img/nplayer-1.png" alt="Captura de N-Player mostrando la biblioteca" class="mobile-screen" loading="lazy">
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-top">
+              <p class="project-type">App Android</p>
+              <div class="project-links">
+                <a href="https://github.com/NotchFG/N-Player" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="Ver repositorio de N-Player">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.604-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3>N-Player</h3>
+            <p>Aplicación Android de reproducción de música con enfoque en experiencia de usuario, control de reproducción y una interfaz moderna. Evolución del antiguo proyecto MiMusica.</p>
+            <ul class="tag-list">
+              <li>Android</li><li>Kotlin</li><li>Jetpack Compose</li><li>Media3</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="repos">
+      <div class="section-head row">
+        <div>
+          <p class="eyebrow">GitHub</p>
+          <h2>Repositorios públicos</h2>
+          <p class="section-lead">Se cargan automáticamente desde mi perfil de GitHub para mantener esta sección actualizada.</p>
+        </div>
+        <a href="https://github.com/NotchFG" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Ver perfil completo</a>
+      </div>
+      <div class="repos-grid" id="repos-grid" aria-live="polite">
+        <div class="repo-skeleton"></div>
+        <div class="repo-skeleton"></div>
+        <div class="repo-skeleton"></div>
+      </div>
+    </section>
+
+    <section class="section container" id="servicios">
+      <div class="section-head">
+        <p class="eyebrow">Servicios</p>
+        <h2>Lo que puedo construir</h2>
+        <p class="section-lead">Trabajo como freelancer en desarrollo web, ayudando a convertir ideas en productos digitales funcionales y bien presentados.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8M12 18v2"/></svg>
+          </div>
+          <h3>Sitios web & Landing pages</h3>
+          <p>Páginas modernas, rápidas y adaptadas a móvil para presentar tu marca, servicio o producto con claridad.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v14H4z"/><path d="M4 9h16M9 9v10"/></svg>
+          </div>
+          <h3>Aplicaciones web</h3>
+          <p>Desarrollo de interfaces y sistemas web que resuelven necesidades reales: catálogos, paneles, portales y más.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 3L4 14h7l-1 7 10-12h-7z"/></svg>
+          </div>
+          <h3>Mejoras y optimización</h3>
+          <p>Ajustes visuales, mejoras de experiencia, organización de contenido y pulido para que tu web se sienta profesional.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container about-section" id="sobre-mi">
+      <div class="about-grid">
+        <div>
+          <p class="eyebrow">Sobre mí</p>
+          <h2>Soy NOTCH.</h2>
+          <p class="about-text">Freelancer en desarrollo web con ganas de crear cosas que se vean bien y funcionen de verdad. Me gusta transformar ideas en productos digitales claros, prácticos y con personalidad. Cada proyecto es una oportunidad para aprender, mejorar y entregar algo de lo que valga la pena sentirse orgulloso.</p>
+          <p class="about-text">Aunque todavía estoy explorando y profundizando en distintas tecnologías, ya he trabajado en proyectos que van desde catálogos web hasta sistemas con paneles administrativos y aplicaciones móviles.</p>
+          <div class="skills-wrap">
+            <p class="skills-label">Tecnologías con las que he trabajado</p>
+            <ul class="tag-list skills-list">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>TypeScript</li><li>React</li><li>Next.js</li><li>Angular</li><li>Tailwind CSS</li><li>Supabase</li><li>Git</li>
+            </ul>
+          </div>
+        </div>
+        <div class="about-panel">
+          <div class="about-panel-inner">
+            <p class="mono panel-title">// enfoque</p>
+            <ul class="focus-list">
+              <li><span class="focus-dot"></span><div><strong>Claridad</strong><span>Interfaces que se entienden rápido.</span></div></li>
+              <li><span class="focus-dot"></span><div><strong>Funcionalidad</strong><span>Que no solo se vea bien, sino que resuelva.</span></div></li>
+              <li><span class="focus-dot"></span><div><strong>Evolución</strong><span>Siempre aprendiendo y mejorando con cada proyecto.</span></div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container contact-section" id="contacto">
+      <div class="contact-card">
+        <div>
+          <p class="eyebrow">Contacto</p>
+          <h2>¿Tienes una idea? Hagámosla realidad.</h2>
+          <p class="section-lead">Estoy disponible para proyectos freelance, colaboraciones o simplemente para charlar sobre una idea. Escríbeme y vemos cómo puedo ayudarte.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="contact-link primary" href="mailto:taitubr24@gmail.com">
+            <span class="contact-link-label">Email</span>
+            <span class="contact-link-value">taitubr24@gmail.com</span>
+          </a>
+          <a class="contact-link" href="https://github.com/NotchFG" target="_blank" rel="noopener noreferrer">
+            <span class="contact-link-label">GitHub</span>
+            <span class="contact-link-value">github.com/NotchFG</span>
+          </a>
+          <div class="contact-link muted">
+            <span class="contact-link-label">LinkedIn</span>
+            <span class="contact-link-value">Próximamente</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> NOTCH. Hecho con enfoque y café.</p>
+      <a href="#inicio" class="back-top">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
